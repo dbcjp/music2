@@ -476,7 +476,8 @@ works = [
     "ensemble": "独唱,pf",
     "text": "N.P.グレコフ",
     "notes": "『星よ、お前はどこに』",
-    "url": "FvQ3vZIeWo0"
+    "url": "FvQ3vZIeWo0",
+    "songtext": "M47"
   },
   {
     "catalog": "M48",
@@ -487,7 +488,8 @@ works = [
     "ensemble": "独唱,Orch",
     "text": "N.P.グレコフ",
     "notes": "『小さな星よ、お前はどこに？ 田舎の歌』の管弦楽改訂版、1858年6月3日〜4日",
-    "url": "p0L9XXV055o"
+    "url": "p0L9XXV055o",
+    "songtext": "M47"
   },
   {
     "catalog": "M49",
