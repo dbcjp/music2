@@ -477,7 +477,7 @@ works = [
     "text": "N.P.グレコフ",
     "notes": "『星よ、お前はどこに』",
     "url": "FvQ3vZIeWo0",
-    "songtext": "mussorgsky/M47"
+    "textUrl": "mussorgsky/M47"
   },
   {
     "catalog": "M48",
