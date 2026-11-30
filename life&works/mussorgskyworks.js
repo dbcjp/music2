@@ -489,7 +489,7 @@ works = [
     "text": "N.P.グレコフ",
     "notes": "『小さな星よ、お前はどこに？ 田舎の歌』の管弦楽改訂版、1858年6月3日〜4日",
     "url": "p0L9XXV055o",
-    "songtext": "mussorgsky/M47"
+    "textUrl": "mussorgsky/M47"
   },
   {
     "catalog": "M49",
